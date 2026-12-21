@@ -1,0 +1,12 @@
+# Linux x86-64, Python 3.11 and CUDA 13. SGLang's worker APIs are version sensitive.
+sglang==0.5.18
+sglang-kernel==0.4.6.post1
+torch==2.13.0
+torchvision==0.28.0
+triton==3.7.1
+flashinfer-python[cu13]==0.6.17
+transformers==5.12.1
+numpy==2.3.5
+pyarrow==25.0.1
+safetensors==0.8.0
+requests>=2.32,<3
